@@ -1,4 +1,6 @@
-# Chess (JS + JSON Demo)
+# ChessGame (JS + JSON Demo)
+
+**[Play Live Demo on GitHub Pages](https://yuetongshi.github.io/ChessGame/board.html)**
 
 A pure client-side JavaScript port of the Python Chess engine, built as an interactive browser demo using JSON storage (`localStorage`).
 
