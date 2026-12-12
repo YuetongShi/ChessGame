@@ -6,7 +6,7 @@ A pure client-side JavaScript port of the Python Chess engine, built as an inter
 
 > **Note:** Since GitHub Pages only hosts static files and cannot execute a Python/SQLite backend, this repository serves as a lightweight **JavaScript + JSON** demo so the game can be played directly in the browser.
 >
-> * **Ported by AI from human-made Python code**
+> * **Ported by AI from human-made hand written Python code**
 > * **Tested and regulated by human**
 
 ## Features
